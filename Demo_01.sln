@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34031.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo_01", "Demo_01\Demo_01.csproj", "{3738F62C-CE9C-4103-8476-A5FDD609109C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaiTap_01", "BaiTap_01\BaiTap_01.csproj", "{F5E967E0-C545-41EA-9844-079CCC24039B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3738F62C-CE9C-4103-8476-A5FDD609109C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3738F62C-CE9C-4103-8476-A5FDD609109C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3738F62C-CE9C-4103-8476-A5FDD609109C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3738F62C-CE9C-4103-8476-A5FDD609109C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5E967E0-C545-41EA-9844-079CCC24039B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5E967E0-C545-41EA-9844-079CCC24039B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5E967E0-C545-41EA-9844-079CCC24039B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5E967E0-C545-41EA-9844-079CCC24039B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2EA6707-61B9-458A-BEED-8B168DF70D97}
+	EndGlobalSection
+EndGlobal
