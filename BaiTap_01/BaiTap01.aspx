@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="WebForm1.aspx.cs" Inherits="BaiTap_01.WebForm1" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="BaiTap01.aspx.cs" Inherits="BaiTap_01.WebForm1" %>
 
 <!DOCTYPE html>
 
