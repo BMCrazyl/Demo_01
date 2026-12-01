@@ -121,7 +121,9 @@
                 </tr>
                 <tr>
                     <td class="auto-style11"></td>
-                    <td class="auto-style12"></td>
+                    <td class="auto-style12">
+                        <asp:Button ID="Button1" runat="server" Text="Button" />
+                    </td>
                 </tr>
             </table>
         </div>
